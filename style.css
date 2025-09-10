@@ -1,0 +1,18 @@
+input, button {
+  padding: 5px;
+  margin: 5px 0;
+}
+
+.opacity-box {
+  background-color: rgba(255, 0, 0, 0.3);
+  padding: 10px;
+}
+
+.text-style {
+  color: red;
+  font-size: 20px;
+  font-style: italic;
+  text-decoration: underline;
+  letter-spacing: 1px;
+  word
+}
